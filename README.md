@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>Hi 👋, I'm Mahmoud Farrag</h1>
-<h3>Front-End Developer | Learning Back-End 🚀</h3>
+<h3>Front-End Developer | Learning Back-End (Laravel) 🚀</h3>
 
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="60%" />
 
@@ -17,7 +17,8 @@
 ## 👨‍💻 About Me
 
 - 💻 **Front-End Developer** focused on building clean & responsive UI  
-- 🌱 Currently learning **Back-End Development (PHP)**  
+- 🌱 Currently learning **Back-End Development with Laravel**  
+- ⚙️ Practicing **PHP, Laravel, MVC, RESTful APIs**  
 - 🎯 My goal: Become a **Full-Stack Developer**  
 - ⚡ I enjoy turning ideas into real web products  
 - 💬 Ask me about **HTML, CSS, JavaScript, jQuery, React**
@@ -34,9 +35,9 @@
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
 
-
 ### ⚙️ Back-End
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 
 ### 🛠 Tools
 ![Git](https://img.shields.io/badge/Git-E44C30?style=flat&logo=git&logoColor=white)
@@ -52,6 +53,7 @@
 <?php
 $Mahmoud = [
   "role" => "Front-End Developer",
-  "learning" => ["PHP", "MySQL", "Back-End Fundamentals"],
+  "learning" => ["PHP", "Laravel", "MySQL", "Back-End Fundamentals"],
+  "focus" => "Laravel Back-End Development",
   "goal" => "Full-Stack Developer"
 ];

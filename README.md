@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Hi 👋, I'm Mahmoud Farag</h1>
+<h1>Hi 👋, I'm Mahmoud Farrag</h1>
 <h3>Front-End Developer | Learning Back-End 🚀</h3>
 
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="60%" />
